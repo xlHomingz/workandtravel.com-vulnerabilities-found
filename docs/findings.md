@@ -1,13 +1,13 @@
 # Findings
 
-Eight observations, with the proof, how sure I am, and the status on **22 Nov 2026**. I keep the severity modest. I describe what I saw, not what might happen in theory.
+Eight observations, with the proof, how sure I am, and the status on **22 Nov 2026** (my last check was at 22:48). I keep the severity modest. I describe what I saw, not what might happen in theory.
 
-| ID | What I saw | How sure | Proof | Status on 22 Nov |
+| ID | What I saw | How sure | Proof | Status on 22 Nov 2026 |
 |---|---|---|---|---|
 | F-01 | Public address returned form data with personal details | **Confirmed** | Images 05, 06 | **Closed** (Images 07, 08) |
 | F-02 | Public API description (`openapi.json`) of the chat backend, with default AI instruction text | **Confirmed** | Images 09, 13, saved copy | Still open at 22:48 |
 | F-03 | Chatbot showed a raw AI-provider quota error | **Confirmed** | Image 02 | Solved (Image 10) |
-| F-04 | Read-only helper lookups worked with no login | **Confirmed** (one), **notes** (others) | Image 11, notes | Still working at about 21:34 |
+| F-04 | Read-only helper lookups worked with no login | **Confirmed** (one), **notes** (others) | Image 11, notes | Still working at 21:34:11 |
 | F-05 | Admin and bot actions needed authorization | **Notes** | My notes | Good result, no issue |
 | F-06 | Three write actions gave a form error before any login result | **Not sure** | My notes | Not tested, on purpose |
 | F-07 | An admin page expects its token in the web address | **Possible concern** | API file and a note | Not tested |
@@ -27,7 +27,7 @@ Eight observations, with the proof, how sure I am, and the status on **22 Nov 20
 **What:** The OpenAPI description of the chat application was public. It has about 35 paths, field definitions, and two default texts: an AI instruction block and a message template.
 **Why it matters:** It gives outsiders a map of the backend, and internal instructions are business information.
 **What it is not:** a breach. I saw no keys, tokens or passwords in the text I reviewed.
-**Status:** Still open on 22 Nov.
+**Status:** Still open on 22 Nov 2026 at 22:48.
 
 ## F-03: Raw upstream error
 

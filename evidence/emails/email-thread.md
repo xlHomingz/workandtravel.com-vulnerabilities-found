@@ -51,6 +51,6 @@ The original Gmail export is [`email-thread.pdf`](email-thread.pdf) (also shown 
 
 ## Outcome
 
-- **20 Nov, 03:28:** first report sent, one screenshot attached ([Image 06](../../assets/screenshots/06-report-attachment-redacted.png), personal data covered here).
-- **22 Nov, 20:16:** follow-up sent, after I saw the address was closed.
-- **No reply** in the thread when I exported it on 22 Nov at 22:08.
+- **20 Nov 2026, 03:28:** first report sent, one screenshot attached ([Image 06](../../assets/screenshots/06-report-attachment-redacted.png), personal data covered here).
+- **22 Nov 2026, 20:16:** follow-up sent, after I saw the address was closed.
+- **No reply** in the thread when I exported it on 22 Nov 2026 at 22:08.

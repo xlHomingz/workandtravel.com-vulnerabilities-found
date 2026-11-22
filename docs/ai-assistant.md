@@ -1,6 +1,6 @@
 # The AI Assistant: Out of Credits, Then Refilled
 
-The chat helper on the site ("Olivia from International Exchange Center") runs on **OpenAI**. The proof is in the error the helper showed on 19 Nov: it points to OpenAI's billing page.
+The chat helper on the site ("Olivia from International Exchange Center") runs on **OpenAI**. The proof is in the error the helper showed on 19 Nov 2026 at 22:53: it points to OpenAI's billing page.
 
 ## Before: no credits (19 Nov 2026, 22:53)
 
@@ -9,7 +9,7 @@ I typed "hi there". Instead of an answer, the helper printed the raw error from 
 ![Quota reached, 19 Nov 2026 at 22:53](../assets/screenshots/02-chat-widget-upstream-error.png)
 <sub>Image 02. Taskbar clock: 10:53 PM, 11/19/2026. The company's OpenAI credits were used up.</sub>
 
-## After: credits refilled (22 Nov 2026, about 21:31)
+## After: credits refilled (22 Nov 2026, 21:31:01)
 
 Three days later the same helper answered normally: "Hi! I'm Olivia from International Exchange Center (IEC)..."
 
@@ -18,14 +18,14 @@ Three days later the same helper answered normally: "Hi! I'm Olivia from Interna
 
 | | Date and time | Screenshot | Result |
 |---|---|---|---|
-| Quota reached | 19 Nov, 22:53 | Image 02 | Raw OpenAI error shown to the visitor |
-| Working again | 22 Nov, about 21:31 | Image 10 | Normal answer from Olivia |
+| Quota reached | 19 Nov 2026, 22:53 | Image 02 | Raw OpenAI error shown to the visitor |
+| Working again | 22 Nov 2026, 21:31:01 | Image 10 | Normal answer from Olivia |
 
 I do not know exactly when the refill happened, only that it was within these three days.
 
 ## What the AI parts of the API show
 
-The public `openapi.json` is the file some people would call "the ChatGPT JSON", because it carries AI text. It still answered on 22 Nov at 20:24 and again at 22:48.
+The public `openapi.json` is the file some people would call "the ChatGPT JSON", because it carries AI text. It still answered on 22 Nov 2026 at 20:24 and again at 22:48.
 
 - A field named `qualification_prompt` has a long default instruction for the AI. In short, it tells the helper to quietly decide if a visitor is a possible lead for non-Work-and-Travel programs, and when to hand over to a human ([Image 09](../assets/screenshots/09-api-spec-ai-config-fields.png)).
 - A `message_template` field holds a default follow-up message in Russian, asking if the visitor still has questions.

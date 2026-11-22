@@ -19,7 +19,7 @@ This is one real story. A person noticed that part of a company website showed p
 | Browser screenshots (with a clock or a time in the file name) | The timeline and what each page showed |
 | Gmail export of the two emails | Exact words and send times |
 | A saved copy of the API description (33-page PDF) | What the file contained |
-| My own notes from 22 Nov | Checks I did not screenshot |
+| My own notes from 22 Nov 2026 (time not recorded) | Checks I did not screenshot |
 
 My notes are weaker proof than screenshots. I say so every time I use them. The original files are kept offline. See [evidence/README.md](../evidence/README.md).
 
@@ -37,6 +37,6 @@ My notes are weaker proof than screenshots. I say so every time I use them. The 
 The first version had mistakes. This version fixes them:
 
 - Some screenshots had the wrong caption. A chat page was called `robots.txt`. A WordPress login page was called the app.
-- It said everything was "fixed". Only one thing is shown as fixed. The API description was still open on the evening of 22 Nov.
+- It said everything was "fixed". Only one thing is shown as fixed. The API description was still open on 22 Nov 2026 at 22:48.
 - The most important finding, the exposed personal data, was missing.
 - The AI file was called `openai.json`. Its real name is `openapi.json`.

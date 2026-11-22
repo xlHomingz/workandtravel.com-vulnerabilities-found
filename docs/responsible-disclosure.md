@@ -5,7 +5,7 @@
 Both emails are shown in full. The original Gmail export is in [evidence/emails/email-thread.pdf](../evidence/emails/email-thread.pdf), the full text is in [evidence/emails/email-thread.md](../evidence/emails/email-thread.md), and a picture of the export is below.
 
 ![Gmail export of the whole thread](../assets/screenshots/17-email-thread-gmail-export.png)
-<sub>Image 17. The thread as exported from Gmail on 22 Nov at 22:08. It has two messages, both from me.</sub>
+<sub>Image 17. The thread as exported from Gmail on 22 Nov 2026 at 22:08. It has two messages, both from me.</sub>
 
 ### Message 1: 20 Nov 2026, 03:28
 
@@ -28,7 +28,7 @@ Both emails are shown in full. The original Gmail export is in [evidence/emails/
 
 ![Report attachment, personal values covered](../assets/screenshots/06-report-attachment-redacted.png)
 
-Image 14 shows the same attachment as I saw it in Gmail on 22 Nov, which proves it was attached:
+Image 14 shows the same attachment as I saw it in Gmail on 22 Nov 2026, which proves it was attached:
 
 ![Attachment in Gmail, personal values covered](../assets/screenshots/14-gmail-attachment-preview-redacted.png)
 
@@ -57,8 +57,8 @@ Image 14 shows the same attachment as I saw it in Gmail on 22 Nov, which proves 
 | Step | Result |
 |---|---|
 | Report sent | Went to the general inbox (no bounce in the thread) |
-| Fix | Address closed by 22 Nov, 20:15. Exact time unknown |
-| Reply | None in the thread as of 22:08 on 22 Nov |
+| Fix | Address closed by 22 Nov 2026, 20:15. Exact date and time unknown |
+| Reply | None in the thread on 22 Nov 2026 at 22:08 |
 | Thanks or confirmation | None |
 | Follow-up | Sent. No reply when I wrote this |
 | More observations | **Not reported yet.** I asked for a contact first |
