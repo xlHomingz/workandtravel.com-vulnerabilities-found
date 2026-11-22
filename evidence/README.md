@@ -8,7 +8,6 @@ This folder lists the evidence. It holds **no raw files**. The originals are kep
 - **Only the personal data of real people is covered.** Names, phone numbers and emails are covered with solid black boxes. Nothing was edited, redrawn or invented.
 - **Full web addresses are visible** in every image that shows an address bar.
 - Browser tab strips were cropped, because they showed unrelated tabs. **The bottom bar with the clock and date is kept in full** wherever the original had one.
-- Eight originals were cropped by Windows and have **no on-screen clock** (images 04, 06, 07, 08, 10, 11, 14, 15). For these I added a dark caption strip under the image with the exact date and time from the file name. The caption is mine and says so.
 - Field names, cities, program names, timestamps and company mailboxes were left visible.
 
 ## Screenshots

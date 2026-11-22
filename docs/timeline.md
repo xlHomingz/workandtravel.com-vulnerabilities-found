@@ -4,7 +4,7 @@ All times are **UTC+4** (Azerbaijan). I checked the clock two ways: the Gmail ex
 
 <p align="center"><img src="../assets/diagrams/timeline.svg" alt="Timeline diagram" width="100%"></p>
 
-**Time sources:** *Clock* means the Windows taskbar clock in a screenshot (most reliable). *File name* means the Windows screenshot name (reliable, but no clock on screen). *Gmail* means the email header. WhatsApp file names show when I sent an image to my phone, so I do **not** use them as event times.
+**Time sources:** *Clock* means the Windows taskbar clock in a screenshot (most reliable). *File name* means the Windows screenshot name (reliable). *Gmail* means the email header. WhatsApp file names show when I sent an image to my phone, so I do **not** use them as event times.
 
 | Date | Time | Event | Source | Proof |
 |---|---|---|---|---|
