@@ -1,5 +1,7 @@
 # Remediation
 
+The same story with the emails is on the [main page](../README.md#before-report-after-the-email-log-story-back-to-back).
+
 ## Before and after
 
 | | Before (19 Nov, 23:21) | After (22 Nov, 20:15 and 20:18) |
