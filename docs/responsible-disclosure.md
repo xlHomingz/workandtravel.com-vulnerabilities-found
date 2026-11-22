@@ -2,14 +2,55 @@
 
 ## What I sent
 
-**Message 1, 20 Nov 2026, 03:28, to the company's public info address.** Subject: *Security vulnerabilities on workandtravel.com.* In short: I found security vulnerabilities on the main and English sites. I had not published anything. I wanted to report them properly, attached a screenshot, and asked who the right person was. I offered to share details once we were in contact.
+Both emails are shown in full. The original Gmail export is in [evidence/emails/email-thread.pdf](../evidence/emails/email-thread.pdf), the full text is in [evidence/emails/email-thread.md](../evidence/emails/email-thread.md), and a picture of the export is below.
+
+![Gmail export of the whole thread](../assets/screenshots/17-email-thread-gmail-export.png)
+<sub>Image 17. The thread as exported from Gmail on 22 Nov at 22:08. It has two messages, both from me.</sub>
+
+### Message 1: 20 Nov 2026, 03:28
+
+**From:** Agil Mammadov <agilmammadovx@gmail.com>
+**To:** info@workandtravel.com
+**Subject:** Security vulnerabilities on workandtravel.com
+
+> Hello,
+>
+> I'm writing to let you know I found some security vulnerabilities on workandtravel.com and en.workandtravel.com.
+>
+> I haven't published anything. I'd like to report them properly. I've attached a screenshot for reference.
+>
+> Could you point me to the right person to speak with? I can share the details once we're in contact.
+>
+> Thank you,
+> Agil
+
+**Attachment:** `Screenshot 2026-11-20 032835.png`. Here is the copy as I sent it, with personal data covered for this repo:
 
 ![Report attachment, personal values covered](../assets/screenshots/06-report-attachment-redacted.png)
-<sub>The one attachment, with personal values covered for this repo. The company received the original.</sub>
 
-**Message 2, 22 Nov 2026, 20:16, same address.** In short: I am following up on my report. The issue seems fixed, and if my email caused that, I am glad. I am disappointed that nobody replied. I have more issues to report, but I would like a reply and a proper contact first. I asked if the team had reviewed the report.
+Image 14 shows the same attachment as I saw it in Gmail on 22 Nov, which proves it was attached:
 
-The messages are summarized here, because the exported thread contains my personal email address.
+![Attachment in Gmail, personal values covered](../assets/screenshots/14-gmail-attachment-preview-redacted.png)
+
+### Message 2: 22 Nov 2026, 20:16
+
+**From:** Agil Mammadov <agilmammadovx@gmail.com>
+**To:** info@workandtravel.com
+
+> Hello,
+>
+> I'm following up on my previous security report regarding workandtravel.com and en.workandtravel.com.
+>
+> I noticed that the issue I reported appears to have been fixed. If this was a result of my email, I'm glad it was addressed.
+>
+> However, I'm disappointed that nobody even acknowledged my report or took the time to respond. I approached you privately and responsibly, expecting at least basic communication.
+>
+> There are additional issues I've identified that I'd like to report, but I'd appreciate some acknowledgment and a proper point of contact first.
+>
+> Please let me know if your team has reviewed my report.
+>
+> Best regards,
+> Agil Mammadov
 
 ## What happened
 

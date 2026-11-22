@@ -15,7 +15,15 @@ The English site has a chat widget ("Olivia from International Exchange Center")
 
 ![Chat widget with a test parameter](../assets/screenshots/01-chat-widget-parameter-check.png)
 
-A second copy of the widget, saved privately, shows the test text printed as plain characters and not treated as HTML. That is the safe behavior, so I found **no injection problem**.
+<a id="image-16"></a>
+**Image 16, 19 Nov, 22:51:35.** A second test. The widget printed my test text as plain characters and did not treat it as HTML. That is the safe behavior, so I found **no injection problem**.
+
+![Test text shown as plain characters](../assets/screenshots/16-chat-widget-text-shown-plain.png)
+
+<a id="image-12"></a>
+**Image 12, 19 Nov, 22:51:58.** The same widget with a `country` test value. It opened normally.
+
+![Widget with a country test value](../assets/screenshots/12-chat-widget-country-parameter-check.png)
 
 <a id="image-02"></a>
 **Image 02, 19 Nov, 22:53.** I sent "hi there". Instead of a reply, the chatbot showed a raw error from its AI provider: the account had **no credits left**. The error included a link to the provider's billing page.
@@ -50,7 +58,12 @@ See [Image 05 in the README](../README.md#main-finding-personal-data-on-a-public
 
 ## 6. The public API description
 
-At **23:35** I opened a machine-readable description of the chat backend (an OpenAPI file). These files are often public on purpose, but they give anyone a full map of an application. My saved copy is 33 pages and lists about 35 paths. I do not publish the original screenshot from that time.
+At **23:35** I opened a machine-readable description of the chat backend (an OpenAPI file). These files are often public on purpose, but they give anyone a full map of an application. My saved copy is 33 pages and lists about 35 paths. 
+
+<a id="image-13"></a>
+**Image 13, 19 Nov, 23:35.** My first look at the API description. It starts with the list of paths, here the path for adding user data.
+
+![First view of the API description](../assets/screenshots/13-api-description-first-view.png)
 
 <a id="image-09"></a>
 **Image 09, 22 Nov, 20:24.** The file was still open. One field has a long block of AI instructions as its default value, and another has a message template.
@@ -69,6 +82,11 @@ At **23:35** I opened a machine-readable description of the chat backend (an Ope
 My notes from the same evening (no screenshots) say the actions that change things, such as adding or removing blocks and managing bot accounts, answered *unauthorized* or *local only*. **I did not find, and I do not claim, that anyone could do admin actions.** Three write actions gave a form error before any login result. I did not test them, because that would have created real data.
 
 ## 8. The assistant works again
+
+<a id="image-15"></a>
+**Image 15, 22 Nov, about 21:24 (file name).** The public greeting address of the chat helper answers with a short text. It is harmless and is shown only for completeness.
+
+![Greeting response](../assets/screenshots/15-greeting-response.png)
 
 <a id="image-10"></a>
 **Image 10, 22 Nov, about 21:31 (file name).** The assistant now answered normally, so the credit problem was solved.

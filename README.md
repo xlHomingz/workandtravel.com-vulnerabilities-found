@@ -91,7 +91,7 @@ After that I only opened pages in a normal browser and read the answers. I stopp
   </tr>
 </table>
 
-All images are explained in [docs/discovery.md](docs/discovery.md) and [evidence/README.md](evidence/README.md).
+All 17 images are explained in [docs/discovery.md](docs/discovery.md) and [evidence/README.md](evidence/README.md). The full email thread is in [evidence/emails](evidence/emails/email-thread.md).
 
 ---
 
@@ -130,6 +130,7 @@ More in [docs/lessons-learned.md](docs/lessons-learned.md).
 | [docs/remediation.md](docs/remediation.md) | Before and after the fix |
 | [docs/lessons-learned.md](docs/lessons-learned.md) | What I learned |
 | [evidence/README.md](evidence/README.md) | List of evidence and file hashes |
+| [evidence/emails/](evidence/emails/email-thread.md) | The full email thread (text and PDF) |
 | `assets/` | Banner, diagram and screenshots |
 
 ---
