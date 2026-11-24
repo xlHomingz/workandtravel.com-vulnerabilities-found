@@ -18,7 +18,7 @@ This repo is only for learning and showing my work. Please do not test these sit
 | **What I found** | A public web address showed form data from real people: **full names, phone numbers, emails, cities and the program they asked about**. You did not need a password. |
 | **What I did** | I emailed the company in private on **20 Nov 2026 at 03:28**. I attached one screenshot and asked who to talk to. |
 | **What changed** | On **22 Nov 2026 at 20:15** the same address said "access denied". I think it was fixed about one day after my email, but I only have a check from two days later. So the exact time is not known. |
-| **What happened next** | I wrote again on **22 Nov 2026 at 20:16**. I said it looked fixed and I had more to report. That evening I saw **no reply, no thanks, and no contact person**. |
+| **What happened next** | I wrote again on **22 Nov 2026 at 20:16**. I said it looked fixed and I had more to report. That evening I saw **no reply, no thanks, and no contact person**. On **24 Nov 2026 at 04:01** the API description was gone too (it now says "Not Found"). I still have had no reply. |
 
 <p align="center">
   <img src="assets/diagrams/timeline.svg" alt="Timeline" width="100%">
@@ -64,6 +64,8 @@ Address: `https://workandtravel.com//wp-json/forms/v1/email-logs`
 | 3. **Fixed** | between 20 Nov 2026, 03:28 and 22 Nov 2026, 20:15 | The address is closed. **The exact moment was not recorded.** The first proof is on 22 Nov 2026 at 20:15 |
 | 4. **Follow-up** | 22 Nov 2026, 20:16 | I write again and offer more information |
 | 5. **Silence** | 22 Nov 2026, 22:08 | The email thread still has only my two messages |
+| 6. **Second fix** | between 22 Nov 2026, 22:48 and 24 Nov 2026, 04:01 | The API description, still open at 22:48, now says "Not Found" (Image 18) |
+| 7. **Still silent** | 24 Nov 2026, 04:01 | I still have had no reply, no thanks and no contact person |
 
 <table>
   <tr>
@@ -136,7 +138,7 @@ More detail is in [docs/findings.md](docs/findings.md).
 | Type | What I saw | How sure am I? |
 |---|---|---|
 | **A. Personal data public** | Form data readable with no login (Image 05) | **Sure.** Later closed. |
-| **B. Public API description** | A file that describes the chat backend, about 35 paths, with default text for an AI helper | **Sure.** Still open on 22 Nov 2026 at 22:48. |
+| **B. Public API description** | A file that describes the chat backend, about 35 paths, with default text for an AI helper | **Sure.** Open on 22 Nov 2026 at 22:48. **Closed** by 24 Nov 2026 at 04:01 (Image 18). |
 | **C. Raw AI error shown** | The chatbot showed a "no credits left" error from the AI company | **Sure.** It was temporary. |
 | **D. Open lookups** | A yes/no check ("is this ID blocked?") worked with no login | **Sure** for one. Others come from my notes. |
 | **E. Protected admin functions** | Admin and bot actions said "unauthorized" or "local only" | **Protected** (from my notes) |
@@ -162,17 +164,22 @@ The chat helper lives at `https://en.workandtravel.com/tz1`. Its public API desc
 
 So the admin and block-user functions **exist and are token-protected**, as far as I could see. I did not get admin access and I do not claim it.
 
-## Still active on 22 November 2026
+## What is closed and what was still open
 
-I did not re-check anything after 22 Nov 2026 at 22:48, so this is the state at that time.
+My last full check was on 22 Nov 2026 at 22:48. On 24 Nov 2026 at 04:01 I re-checked **only** the API description. The other rows were not re-checked after 22 Nov 2026.
 
 | Item | Status |
 |---|---|
 | Form-log address (the main finding) | **Closed.** Says access denied (401). |
-| `openapi.json` (the API description, with the AI instruction text) | **Still open**, seen at 20:24 and 22:48 |
-| Open block-list check | **Still open**, seen at 21:34:11 |
-| Admin and block-user endpoints | **Exist. Need a token.** |
-| Chat helper | **Working again** (OpenAI credits refilled) |
+| `openapi.json` (the API description, with the AI instruction text) | **Closed.** Open on 22 Nov 2026 at 20:24 and 22:48. On 24 Nov 2026 at 04:01 it says "Not Found" ([Image 18](assets/screenshots/18-api-description-now-not-found.png)) |
+| Open block-list check | **Open** on 22 Nov 2026 at 21:34:11. Not re-checked since |
+| Admin and block-user endpoints | **Exist. Need a token** (22 Nov 2026). Not re-checked since |
+| Chat helper | **Working again** on 22 Nov 2026 at 21:31:01 (OpenAI credits refilled). Not re-checked since |
+
+<p align="center"><img src="assets/screenshots/18-api-description-now-not-found.png" alt="The API description address now says Not Found" width="90%"></p>
+<p align="center"><sub><b>Image 18.</b> 24 Nov 2026, 04:01:32 (taskbar clock). The API description address now answers <code>{"detail":"Not Found"}</code>. On 22 Nov 2026 at 22:48 it was still open.</sub></p>
+
+The API description closed **after** my follow-up email (22 Nov 2026, 20:16) and **after** my last open check (22 Nov 2026, 22:48). That is a gap of at most 29 hours 13 minutes. The company never wrote to me, so I cannot say if the follow-up caused it.
 
 ---
 
@@ -228,6 +235,7 @@ All 17 images are explained in [docs/discovery.md](docs/discovery.md) and [evide
 2. **Between 20 Nov 2026, 03:28 and 22 Nov 2026, 20:15:** The open address was closed. I think it took about a day. My records only show it was closed by 22 Nov 2026 at 20:15.
 3. **22 Nov 2026, 20:16:** I wrote again. I said it looked fixed, I had more to report, and I wanted a reply and a contact first.
 4. **22 Nov 2026, 22:08:** My saved email thread showed two messages, both from me.
+5. **24 Nov 2026, 04:01:** The API description now says "Not Found". I have still had no reply.
 
 I do not know why no one replied. Inboxes get busy and mail gets missed. The point is simple: **a fix with no reply leaves the reporter guessing.** More in [docs/responsible-disclosure.md](docs/responsible-disclosure.md).
 

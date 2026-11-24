@@ -14,6 +14,8 @@ The public API description (`openapi.json`) lists **35 paths and 36 operations**
 
 Base address: `https://en.workandtravel.com/tz1`
 
+**Update, 24 Nov 2026, 04:01:** the API description itself now answers "Not Found" ([Image 18](../assets/screenshots/18-api-description-now-not-found.png)). The tables below show what I saw on 22 Nov 2026 and have not been re-checked.
+
 ## AI helper ("generations")
 
 | Method | Path | What I saw |

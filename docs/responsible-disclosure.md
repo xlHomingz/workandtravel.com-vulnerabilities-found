@@ -62,6 +62,8 @@ Image 14 shows the same attachment as I saw it in Gmail on 22 Nov 2026, which pr
 | Thanks or confirmation | None |
 | Follow-up | Sent. No reply when I wrote this |
 | More observations | **Not reported yet.** I asked for a contact first |
+| Second change | The API description, open on 22 Nov 2026 at 22:48, answers "Not Found" on 24 Nov 2026 at 04:01 |
+| Reply by 24 Nov 2026, 04:01 | **None.** I still have had no reply |
 
 ## A fair look at my own approach
 
@@ -72,6 +74,10 @@ Image 14 shows the same attachment as I saw it in Gmail on 22 Nov 2026, which pr
 - I used the general info address. I did not find a security contact, and I did not look for a `security.txt` file or other channels.
 - My follow-up was written right after I saw the fix and showed disappointment. It was fair, but a calm, factual version may get a reply more easily.
 - I held back the other observations. That was careful, but it means some items are still open and unreported.
+
+## Update, 24 Nov 2026, 04:01
+
+After my follow-up, the API description I had offered to report was also closed. The company still has not written to me. So now two of the things I saw were fixed, and I have had no acknowledgment for either. I do not know whether my emails caused the changes.
 
 ## About the silence
 

@@ -1,11 +1,11 @@
 # Findings
 
-Eight observations, with the proof, how sure I am, and the status on **22 Nov 2026** (my last check was at 22:48). I keep the severity modest. I describe what I saw, not what might happen in theory.
+Eight observations, with the proof, how sure I am, and the status on **22 Nov 2026** (my last full check was at 22:48; F-02 was re-checked on 24 Nov 2026 at 04:01). I keep the severity modest. I describe what I saw, not what might happen in theory.
 
 | ID | What I saw | How sure | Proof | Status on 22 Nov 2026 |
 |---|---|---|---|---|
 | F-01 | Public address returned form data with personal details | **Confirmed** | Images 05, 06 | **Closed** (Images 07, 08) |
-| F-02 | Public API description (`openapi.json`) of the chat backend, with default AI instruction text | **Confirmed** | Images 09, 13, saved copy | Still open at 22:48 |
+| F-02 | Public API description (`openapi.json`) of the chat backend, with default AI instruction text | **Confirmed** | Images 09, 13, 18, saved copy | **Closed** ("Not Found" on 24 Nov 2026, 04:01) |
 | F-03 | Chatbot showed a raw AI-provider quota error | **Confirmed** | Image 02 | Solved (Image 10) |
 | F-04 | Read-only helper lookups worked with no login | **Confirmed** (one), **notes** (others) | Image 11, notes | Still working at 21:34:11 |
 | F-05 | Admin and bot actions needed authorization | **Notes** | My notes | Good result, no issue |
@@ -27,7 +27,7 @@ Eight observations, with the proof, how sure I am, and the status on **22 Nov 20
 **What:** The OpenAPI description of the chat application was public. It has about 35 paths, field definitions, and two default texts: an AI instruction block and a message template.
 **Why it matters:** It gives outsiders a map of the backend, and internal instructions are business information.
 **What it is not:** a breach. I saw no keys, tokens or passwords in the text I reviewed.
-**Status:** Still open on 22 Nov 2026 at 22:48.
+**Status:** Open on 22 Nov 2026 at 22:48. **Closed** by 24 Nov 2026 at 04:01, when it answers `{"detail":"Not Found"}` ([Image 18](../assets/screenshots/18-api-description-now-not-found.png)). This happened after my follow-up email (22 Nov 2026, 20:16), and at most 29 hours 13 minutes after my last open check. I do not know the exact time, and I do not know if the follow-up caused it. A "Not Found" only tells me the description is no longer served. It does not tell me anything about the application behind it.
 
 ## F-03: Raw upstream error
 
@@ -61,6 +61,6 @@ A page at `/pages/parser` and an endpoint `/api/v1/parser/convert` convert `.xls
 - That the site was hacked or a database was breached.
 - That I got admin access or ran any admin action.
 - That every endpoint was vulnerable, or that a certain number of people were affected.
-- That anything except F-01 was fixed.
+- That anything except F-01 and F-02 was fixed. I have not re-checked the others since 22 Nov 2026.
 
 See also: [api-map.md](api-map.md) for every endpoint and [ai-assistant.md](ai-assistant.md) for the OpenAI story.

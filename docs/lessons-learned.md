@@ -21,6 +21,8 @@
 - **Publish a way to be told.** A `security.txt` file or a security email address, plus a promise to answer in a few days, turns a stranger's discovery into a normal ticket.
 - **Stay fair.** A clear, calm follow-up works better than frustration.
 
+- **Silent fixes make it hard to learn.** Two of my findings were closed without a message. I cannot tell whether my report helped, so I cannot tell if the company wants more information.
+
 ## What I would do differently
 
 1. Look for a security contact before writing.

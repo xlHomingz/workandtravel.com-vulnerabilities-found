@@ -27,8 +27,11 @@ All times are **UTC+4** (Azerbaijan). I checked the clock two ways: the Gmail ex
 | 22 Nov 2026 | 21:34:11 | Open lookup still answers | File name | Image 11 |
 | 22 Nov 2026 | 22:08 | Email thread shows two messages, both mine | Gmail print | [Image 17](../assets/screenshots/17-email-thread-gmail-export.png) |
 | 22 Nov 2026 | 22:48 | API description saved to PDF, still open | PDF metadata | Saved copy |
+| 22 Nov 2026 to 24 Nov 2026 | 22:48 to 04:01 | The API description is closed. Exact time not recorded | n/a | n/a |
+| 24 Nov 2026 | **04:01:32** | **API description address answers "Not Found".** I still have had no reply | Clock | [Image 18](../assets/screenshots/18-api-description-now-not-found.png) |
 
 ## What this shows and what it does not
 
 - **Shows:** I saw the exposure on 19 Nov 2026 at 23:21, reported it about four hours later, and it was closed by 20:15 on 22 Nov 2026, at most 64 hours 47 minutes after my report.
-- **Does not show:** the exact fix time, whether my report caused the fix, or whether the company read my email. "About a day" is my memory, not a record.
+- **Also shows:** the API description was open at 22:48 on 22 Nov 2026 and closed by 04:01 on 24 Nov 2026, at most 29 hours 13 minutes later, and after my follow-up email.
+- **Does not show:** the exact fix times, whether my report caused the fix, or whether the company read my email. "About a day" is my memory, not a record.

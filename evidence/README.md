@@ -31,6 +31,7 @@ This folder lists the evidence. It holds **no raw files**. The originals are kep
 | E-14 | Screenshot 2026-11-22 213101.png | 22 Nov 2026, 21:31:01 (file name) | [10-chat-assistant-restored.png](../assets/screenshots/10-chat-assistant-restored.png) | Optimised only | `5756c42c77256572...` |
 | E-15 | Screenshot 2026-11-22 213411.png | 22 Nov 2026, 21:34:11 (file name) | [11-unauthenticated-lookup-result.png](../assets/screenshots/11-unauthenticated-lookup-result.png) | Optimised only | `95e1980d86537f24...` |
 
+| E-16 | New screenshot (24 Nov 2026) | 24 Nov 2026, 04:01:32 (clock) | [18-api-description-now-not-found.png](../assets/screenshots/18-api-description-now-not-found.png) | Optimised only; full bottom bar kept | `2de77bf8bd7208c4...` |
 
 ## Other evidence
 
@@ -39,7 +40,7 @@ This folder lists the evidence. It holds **no raw files**. The originals are kep
 | Gmail export of the full email thread | [emails/email-thread.pdf](emails/email-thread.pdf), text in [emails/email-thread.md](emails/email-thread.md), picture [Image 17](../assets/screenshots/17-email-thread-gmail-export.png) |
 | Capture at 22:51:35 (test text shown as plain characters) | [Image 16](../assets/screenshots/16-chat-widget-text-shown-plain.png). Taken from a copy I sent to my phone, so the file name time is a transfer time. |
 | Seven other `WhatsApp Image ...` files | Full-screen copies of screenshots above. Not repeated here. The two that show personal data are not published uncovered. |
-| Saved API description (33-page PDF) | Kept offline. I checked it for credentials and found none. |
+| Saved API description (33-page PDF) | Exported on 22 Nov 2026 at 22:48. Uploaded a second time on 24 Nov 2026 with identical content. Kept offline. I checked it for credentials and found none. |
 | Working notes (HTML endpoint inventory) | Kept offline. Source for the claims marked *notes*. Weaker proof than screenshots. |
 
 ## Time sources

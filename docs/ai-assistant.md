@@ -25,7 +25,7 @@ I do not know exactly when the refill happened, only that it was within these th
 
 ## What the AI parts of the API show
 
-The public `openapi.json` is the file some people would call "the ChatGPT JSON", because it carries AI text. It still answered on 22 Nov 2026 at 20:24 and again at 22:48.
+The public `openapi.json` is the file some people would call "the ChatGPT JSON", because it carries AI text. It still answered on 22 Nov 2026 at 20:24 and again at 22:48. On 24 Nov 2026 at 04:01:32 it answers "Not Found" ([Image 18](../assets/screenshots/18-api-description-now-not-found.png)), so the AI instruction text is no longer public there.
 
 - A field named `qualification_prompt` has a long default instruction for the AI. In short, it tells the helper to quietly decide if a visitor is a possible lead for non-Work-and-Travel programs, and when to hand over to a human ([Image 09](../assets/screenshots/09-api-spec-ai-config-fields.png)).
 - A `message_template` field holds a default follow-up message in Russian, asking if the visitor still has questions.

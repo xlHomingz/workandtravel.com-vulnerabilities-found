@@ -70,6 +70,10 @@ At **23:35** I opened a machine-readable description of the chat backend (an Ope
 
 ![API description with AI instruction text](../assets/screenshots/09-api-spec-ai-config-fields.png)
 
+*Update:* on 24 Nov 2026 at 04:01:32 the same address answers "Not Found" ([Image 18](../assets/screenshots/18-api-description-now-not-found.png)).
+
+![API description address answering Not Found](../assets/screenshots/18-api-description-now-not-found.png)
+
 *Fair reading:* prompts inside a spec are **not a vulnerability by themselves**. I saw no keys, tokens or passwords in the text I reviewed. The concern is information disclosure: it helps outsiders understand the system, and it stayed public after the main problem was fixed.
 
 ## 7. Open lookups and protected actions
